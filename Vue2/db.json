@@ -1,0 +1,9 @@
+{
+    "assignments" :
+    [
+        { "id": 1, "name": "Up in the Morning", "complete": false, "tag": "math" },
+        { "id": 2, "name": "Ready for the Office", "complete": false, "tag": "science" },
+        { "id": 3, "name": "Complete the Vue.Js", "complete": false, "tag": "programming" },
+        { "id": 4, "name": "Preparing for Interview", "complete": true, "tag": "career" }
+    ]
+}
